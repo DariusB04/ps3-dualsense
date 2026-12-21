@@ -12,8 +12,7 @@ Tested on a CECHC04 (4.93 CEX, Cobra 8.5): the PS button works in the XMB, and t
 ## What it does not do
 - Rumble from games: it is not known yet where a plugin can receive it.
 - Over Bluetooth: no motion, no lights.
-- Adaptive triggers, speaker, microphone: PS3 games do not know them.
-- Pressure-sensitive face buttons: the DualSense does not measure pressure, so a press reads as full.
+- Speaker and microphone: PS3 games do not know them.
 
 ## Install
 1. Copy `ds5pad.sprx` to `/dev_hdd0/plugins/` (FTP, for example webMAN MOD).
